@@ -4,8 +4,8 @@
 **Topics:** `Array`, `Divide and Conquer`, `Dynamic Programming`
 
 ### 🚀 Performance
-- **Runtime:** `1 ms` (Beats `35.84%` of users)
-- **Memory:** `71.4 MB` (Beats `99.14%` of users)
+- **Runtime:** `0 ms` (Beats `100.00%` of users)
+- **Memory:** `71.7 MB` (Beats `63.17%` of users)
 
 ### 📝 Problem Description
 
